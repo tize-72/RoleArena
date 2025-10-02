@@ -6,7 +6,7 @@ The code for paper :
 
 ## The pipeline of RoleArena : 
 
-![](E:/code/Fig/RoleArena_01.png)
+![](./Fig/RoleArena_01.png)
 
 
 
@@ -102,8 +102,8 @@ python eval.py
 
 ### ZH
 
-![](E:/code/Fig/case_zh_01.png)
+![](./Fig/case_zh_01.png)
 
 ### EN
 
-![](E:/code/Fig/case_en_01.png)
+![](./Fig/case_en_01.png)
