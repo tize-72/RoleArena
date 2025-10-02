@@ -1,0 +1,29 @@
+max_turns : 150
+
+require_turns : 50
+
+model : deepseek
+
+temperature : 0.6
+
+top_p : 0.95
+
+role_pairs : 200
+
+random_seed : 78
+
+agent_api_base : "xxx"
+
+api_kesy : sk-xxx
+
+output_path : output
+
+env_turn_gap : 5
+
+role_turn_gap : 5
+
+role_nums_one_scene : 2
+
+role_nums : 1
+
+language : en
