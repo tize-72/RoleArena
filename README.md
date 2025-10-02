@@ -20,7 +20,7 @@ pip install -r requirements.txt
 
 Then, you should set your own **api-key** and **api address** in /config/mapping.py
 
-We recommend that you use [SGlang](https://github.com/sgl-project/sglang) to deploy open source models. 
+We recommend that you use 👍[SGlang](https://github.com/sgl-project/sglang) to deploy open source models. 
 
 Make sure you have the right key and address!
 
@@ -50,7 +50,7 @@ This allows you to run simulation sessions in a multi-threaded manner.
 
 
 
-### Training *PlotRole*
+### Training *PlotRole🔥*
 
 We provide a complete training script :
 
@@ -84,7 +84,7 @@ swift sft \
     --deepspeed zero3
 ```
 
-We thank [ms-swift](https://github.com/modelscope/ms-swift) for providing the training framework!
+We thank [ms-swift](https://github.com/modelscope/ms-swift) for providing the training framework!😁
 
 
 
